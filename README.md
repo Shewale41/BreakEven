@@ -5,7 +5,7 @@ optimistic number, but with a **distribution of thousands of possible futures** 
 returns, home appreciation, and rent inflation are uncertain, and pretending otherwise is how
 naive calculators mislead people.
 
-**[Live demo →](#)** _(deploy to Vercel/Netlify and put the link here)_
+**[Live demo →](#)** _(https://breakeven-tan.vercel.app/)_
 
 ![screenshot placeholder](#)
 
