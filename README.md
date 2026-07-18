@@ -7,14 +7,14 @@ naive calculators mislead people.
 
 **[Live demo →](#)** _(https://breakeven-tan.vercel.app/)_
 
-![screenshot placeholder](
+![screenshot]
  
  ![alt text](./screenshots/image.png)
  
  ![alt text](./screenshots/image-1.png)
 
  ![alt text](./screenshots/image-2.png)
-)
+
 
 ## The problem
 
