@@ -7,7 +7,14 @@ naive calculators mislead people.
 
 **[Live demo →](#)** _(https://breakeven-tan.vercel.app/)_
 
-![screenshot placeholder](#)
+![screenshot placeholder](
+ 
+ ![alt text](./screenshots/image.png)
+ 
+ ![alt text](./screenshots/image-1.png)
+
+ ![alt text](./screenshots/image-2.png)
+)
 
 ## The problem
 
@@ -58,7 +65,7 @@ deductions, PMI, refinancing, or the real-world correlation between home appreci
 growth, and market returns (here sampled independently for simplicity). See the in-app
 "How this is calculated" section for the full list of assumptions.
 
-## What I'd build next
+## What I'll build next a promise to me only :)
 
 - Server-side historical dataset refresh (currently a static snapshot)
 - Job-offer comparison mode (same simulation engine, different inputs)
